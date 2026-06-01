@@ -1,0 +1,12 @@
+version: '3.9'
+
+services:
+
+
+  placeholder:
+    image: alpine
+    command: echo "No application services configured yet"
+
+networks:
+  tech-store-network:
+    driver: bridge
